@@ -1,0 +1,1 @@
+<p style="text-align:center; padding:1rem; background-color:#3C4862; color:#9ea4b1;"> &copy; LCG 2023 </p>
